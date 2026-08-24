@@ -93,8 +93,8 @@ public class AUG_21ST {
         // linearSearchString("hello i am pradan",'a');
         // linearSearchArrRange(arr, 14, 1, 3);
         // MinNum(arr);
-        // Search2D(Arr2d, 0);
-        // System.out.println(findNumbers(arr));
+        Search2D(Arr2d, 0);
+        System.out.println(findNumbers(arr));
         System.out.println(maximumWealth(Arr2d)); 
 
     }
