@@ -54,8 +54,8 @@
         }
     }
     public static void main(String[] args){
-        int[] arr={-71,-9,-2,0,3,5,67,91};
-        System.out.println(binarysearch(arr, -71)); 
+        int[] arr={5,7,7,7,8,8,9};
+        System.out.println(binarysearch(arr, 7)); 
     
     }
 
