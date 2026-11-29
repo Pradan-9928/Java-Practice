@@ -34,7 +34,7 @@ class AUG_28TH{
         }
         return end;
     }
-    public char nextGreatestLetter(char[] letters, char target) {
+    public static char nextGreatestLetter(char[] letters, char target) {
         int start=0;
         int end=letters.length-1;
         while(start<=end){
@@ -45,7 +45,7 @@ class AUG_28TH{
             else if(letters[mid]>target){
                 end=mid-1;
             }
-            else if({
+            else{
                 return letters[mid];
             }
         
